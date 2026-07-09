@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEN202 ASSIGNMENT</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <p>SIM</p>
+      <nav>
+        <ul>
+          <li><a href="#about-section">About</a></li>
+          <li><a href="#report-section">Report</a></li>
+          <li><a href="#incident-section">Incidents</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero-section">
+        <div class="hero">
+          <div>
+            <h1 class="hero-head">
+              Making Our Campus Safer Through Timely Incident Reporting
+            </h1>
+            <p class="hero-text">
+              The Security Incident Mapping(SIM) System provides a simple and
+              reliable platform for reporting and documenting security incidents
+              on and around campus. By working together, we can create a safer
+              environment for everyone.
+            </p>
+            <button class="hero-button">
+              <a href="">Report an Incident</a>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="about-section" id="about-section">
+        <div>
+          <h2 class="about-head">About SIM</h2>
+          <p class="about-text">
+            The Security Incident Mapping(SIM) System is designed to helps
+            studens,staffs, and members of the campus <br />community report
+            security incidents quickly and easily. It promotes better
+            communication and supports improved <br />
+            security awareness and response.
+          </p>
+        </div>
+        <div>
+          <h2 class="about-head">What We Offer</h2>
+          <div>
+            <div class="offer-cont">
+              <h3 class="offer-head">Incident Reporting</h3>
+              <p class="about-text">
+                Report security incidents quickly through an easy-to-use form.
+              </p>
+            </div>
+            <div class="offer-cont">
+              <h3 class="offer-head">Location Recording</h3>
+              <p class="about-text">
+                Records where incidents occur to help identify areas of concern.
+              </p>
+            </div>
+            <div class="offer-cont">
+              <h3 class="offer-head">Incident Recors</h3>
+              <p class="about-text">
+                View reported incidents and their current status.
+              </p>
+            </div>
+            <div class="offer-cont">
+              <h3 class="offer-head">Campus Safety</h3>
+              <p class="about-text">
+                Support a safer campus by encouraging timely reporting.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="incident-section" id="incident-section">
+        <h2 class="incident-head">Reported Incidents</h2>
+        <p class="incident-text">
+          Below are the most recently reported incidents.Each report <br />
+          includes important details such as the incident type,location,date and
+          current status
+        </p>
+        <div class="incident-main-div">
+          <div class="incident-sub-div">
+            <h3 class="subdiv-head">Theft</h3>
+            <p class="subdiv-text">Location:Small Gate</p>
+            <p class="subdiv-text">Date:3 June 2026</p>
+            <p class="subdiv-text">Status:Pending</p>
+          </div>
+          <div class="incident-sub-div">
+            <h3 class="subdiv-head">Robbery</h3>
+            <p class="subdiv-text">Location:Main Gate</p>
+            <p class="subdiv-text">Date:3 May 2026</p>
+            <p class="subdiv-text">Status:Pending</p>
+          </div>
+          <div class="incident-sub-div">
+            <h3 class="subdiv-head">Theft</h3>
+            <p class="subdiv-text">Location:Glo Mast</p>
+            <p class="subdiv-text">Date:12 August 2025</p>
+            <p class="subdiv-text">Status:Resolved</p>
+          </div>
+          <div class="incident-sub-div">
+            <h3 class="subdiv-head">Assault</h3>
+            <p class="subdiv-text">Location:Medoline Street</p>
+            <p class="subdiv-text">Date:12 february 2026</p>
+            <p class="subdiv-text">Status:Pending</p>
+          </div>
+        </div>
+      </section>
+      <section class="report-section" id="report-section">
+        <h2 class="incident-head">Report an Incident</h2>
+        <p class="incident-text">
+          Help keep our campus safe by reporting any security incident you have
+          experienced or witnessed. <br />Please provide accurate information to
+          assist with proper documentation.
+        </p>
+        <form action="" class="report-form">
+          <div class="label-div">
+            <label for="fullname">Enter your Fullname:</label>
+            <input type="text" id="fullname" placeholder="Fullname" required />
+          </div>
+          <div class="label-div">
+            <label for="usertype">User Type:</label>
+            <select name="" id="usertype" required>
+              <option value="">Select User Type</option>
+              <option>Student</option>
+              <option>Staff</option>
+              <option>Landlord</option>
+            </select>
+          </div>
+          <div class="label-div">
+            <label for="phone">Phone Number:</label>
+            <input
+              type="text"
+              id="phone"
+              placeholder="Enter your phone number"
+              required
+            />
+          </div>
+
+          <div class="label-div">
+            <label for="incident">Incident Types</label>
+            <select name="" id="incident" required>
+              <option value="">Select Incident Type</option>
+              <option>Theftt</option>
+              <option>Assault</option>
+              <option>Robbery</option>
+              <option>Harrassment</option>
+              <option>Suspicious Activity</option>
+              <option>Others</option>
+            </select>
+          </div>
+          <div class="label-div">
+            <label for="location">Enter Incident Location:</label>
+            <input type="text" id="location" required />
+          </div>
+          <div class="label-div">
+            <label for="datee">Date:</label>
+            <input type="date" id="date" required />
+          </div>
+          <div class="label-div">
+            <label for="description">Description:</label>
+            <textarea
+              id="description"
+              rows="5"
+              placeholder="Describe what happened..."
+            ></textarea>
+          </div>
+          <button class="submit-btn">Submit Report</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-div">
+        <div>
+          <h2 class="subdiv-head">SIM</h2>
+          <p class="subdiv-text">
+            Every report contributes to creating a safer campus community.
+          </p>
+        </div>
+        <div>
+          <h2 class="subdiv-head">Quick Links</h2>
+          <p class="subdiv-text">Home</p>
+          <p class="subdiv-text">Report</p>
+          <p class="subdiv-text">Incidents</p>
+        </div>
+        <div>
+          <h2 class="subdiv-head">Contact Information</h2>
+          <p class="subdiv-text">E-mail:preciouseniolang@gmail.com</p>
+          <p class="subdiv-text">Phone Number:09058500--5</p>
+        </div>
+      </div>
+      <p class="copy-text">&copy; Security Incident Mapping System</p>
+    </footer>
+  </body>
+</html>
